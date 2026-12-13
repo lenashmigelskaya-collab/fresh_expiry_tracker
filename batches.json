@@ -1,0 +1,22 @@
+[
+  {
+    "barcode": "4607012345011",
+    "article": "348912",
+    "name": "Булочка Свердловская с творогом 120 г",
+    "department": "Хлеб",
+    "qty": 4,
+    "production_date": "2026-11-13",
+    "expiry_date": "2026-12-13",
+    "status": "discounted"
+  },
+  {
+    "barcode": "4607012345011",
+    "article": "348912",
+    "name": "Булочка Свердловская с творогом 120 г",
+    "department": "Хлеб",
+    "qty": 5,
+    "production_date": "2026-11-15",
+    "expiry_date": "2026-12-15",
+    "status": "active"
+  }
+]
